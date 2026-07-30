@@ -1,0 +1,4 @@
+Best model    : K-Nearest Neighbors
+Problem type  : regression
+Model file    : best_model_k-nearest_neighbors.joblib
+Scaler file   : scaler.joblib
